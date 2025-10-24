@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LaserFlow Demo</title>
+    <style>
+      html, body {
+        margin: 0;
+        padding: 0;
+        background: #060010;
+        color: #fff;
+        font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      }
+      .section {
+        padding: 32px 20px;
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+      .demo-box {
+        position: relative;
+        width: 100%;
+        height: 500px;
+        overflow: hidden;
+        border-radius: 16px;
+        border: 1px solid #2a123a;
+        background: #060010;
+      }
+      .demo-box.tall {
+        height: 800px;
+      }
+      .content-overlay {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 86%;
+        height: 60%;
+        background: #060010;
+        border-radius: 20px;
+        border: 2px solid #FF79C6;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-size: 2rem;
+        z-index: 6;
+      }
+      img.reveal {
+        position: absolute;
+        width: 100%;
+        top: -50%;
+        z-index: 5;
+        mix-blend-mode: lighten;
+        opacity: 0.3;
+        pointer-events: none;
+        --mx: -9999px;
+        --my: -9999px;
+        -webkit-mask-image: radial-gradient(circle at var(--mx) var(--my), rgba(255,255,255,1) 0px, rgba(255,255,255,0.95) 60px, rgba(255,255,255,0.6) 120px, rgba(255,255,255,0.25) 180px, rgba(255,255,255,0) 240px);
+        mask-image: radial-gradient(circle at var(--mx) var(--my), rgba(255,255,255,1) 0px, rgba(255,255,255,0.95) 60px, rgba(255,255,255,0.6) 120px, rgba(255,255,255,0.25) 180px, rgba(255,255,255,0) 240px);
+        -webkit-mask-repeat: no-repeat;
+        mask-repeat: no-repeat;
+      }
+      .stack { display: grid; gap: 16px; }
+      .row { display: grid; gap: 12px; }
+      .pill { display:inline-block; padding: 6px 10px; border-radius: 999px; background:#1a0a22; border:1px solid #361344; color:#b98ad1; font-size:12px; }
+      .controls { display:flex; gap:12px; flex-wrap:wrap; align-items:center; }
+      .controls label { font-size:14px; color:#c8a4df; }
+      .controls input[type="range"] { width: 220px; }
+    </style>
+    <!-- three.js from CDN -->
+    <script src="https://unpkg.com/three@0.160.0/build/three.min.js"></script>
+    <!-- laserflow class -->
+    <script type="module" src="./laserflow.js"></script>
+  </head>
+  <body>
+    <div class="section stack">
+      <div class="row">
+        <span class="pill">Basic</span>
+        <div id="basic" class="demo-box"></div>
+      </div>
+
+      <div class="row">
+        <span class="pill">Interactive reveal</span>
+        <div id="reveal" class="demo-box tall">
+          <div class="content-overlay">Ваш контент здесь</div>
+          <img class="reveal" id="revealImg" src="https://images.unsplash.com/photo-1530981785497-a62037228fe1?q=80&w=2070&auto=format&fit=crop" alt="Reveal" />
+        </div>
+      </div>
+
+      <div class="row">
+        <span class="pill">Controls</span>
+        <div class="controls">
+          <label>
+            Цвет
+            <input id="colorPicker" type="color" value="#FF79C6" />
+          </label>
+          <label>
+            Плотность wisps
+            <input id="wispDensity" type="range" min="0" max="2" step="0.01" value="1" />
+          </label>
+          <label>
+            Туман
+            <input id="fogIntensity" type="range" min="0" max="1.2" step="0.01" value="0.45" />
+          </label>
+        </div>
+      </div>
+    </div>
+
+    <script type="module">
+      // Basic
+      const basicEl = document.getElementById('basic');
+      const basic = new window.LaserFlow(basicEl, {
+        color: '#FF79C6',
+        horizontalBeamOffset: 0.1,
+        verticalBeamOffset: 0.0,
+      });
+
+      // Reveal example
+      const revealEl = document.getElementById('reveal');
+      const revealImg = document.getElementById('revealImg');
+      const reveal = new window.LaserFlow(revealEl, {
+        color: '#FF79C6',
+        horizontalBeamOffset: 0.1,
+        verticalBeamOffset: 0.0,
+      });
+
+      function updateMaskFromMouse(e) {
+        const rect = revealEl.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+        revealImg.style.setProperty('--mx', `${x}px`);
+        revealImg.style.setProperty('--my', `${y + rect.height * 0.5}px`);
+      }
+      function hideMask() {
+        revealImg.style.setProperty('--mx', '-9999px');
+        revealImg.style.setProperty('--my', '-9999px');
+      }
+      revealEl.addEventListener('mousemove', updateMaskFromMouse);
+      revealEl.addEventListener('mouseleave', hideMask);
+
+      // Controls
+      const colorPicker = document.getElementById('colorPicker');
+      colorPicker.addEventListener('input', (e) => {
+        basic.setOptions({ color: e.target.value });
+        reveal.setOptions({ color: e.target.value });
+      });
+
+      const wispDensity = document.getElementById('wispDensity');
+      wispDensity.addEventListener('input', (e) => {
+        const v = parseFloat(e.target.value);
+        basic.setOptions({ wispDensity: v });
+        reveal.setOptions({ wispDensity: v });
+      });
+
+      const fogIntensity = document.getElementById('fogIntensity');
+      fogIntensity.addEventListener('input', (e) => {
+        const v = parseFloat(e.target.value);
+        basic.setOptions({ fogIntensity: v });
+        reveal.setOptions({ fogIntensity: v });
+      });
+
+      // Cleanup on page unload (optional)
+      window.addEventListener('beforeunload', () => {
+        basic.destroy();
+        reveal.destroy();
+      });
+    </script>
+  </body>
+</html>
