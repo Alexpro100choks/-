@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Блог - Чупик Александр</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg-animation"></div>
+  <div class="floating-shapes">
+    <div class="shape shape-1"></div>
+    <div class="shape shape-2"></div>
+    <div class="shape shape-3"></div>
+    <div class="shape shape-4"></div>
+    <div class="shape shape-5"></div>
+  </div>
+  <div class="grid-overlay"></div>
+
+  <header class="header">
+    <nav class="nav-container">
+      <a href="index.html" class="logo">CA<span>.dev</span></a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="nav-toggle-label"><span></span></label>
+      <ul class="nav-links">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="about.html">Обо мне</a></li>
+        <li><a href="skills.html">Навыки</a></li>
+        <li><a href="projects.html">Проекты</a></li>
+        <li><a href="services.html">Услуги</a></li>
+        <li><a href="blog.html" class="active">Блог</a></li>
+        <li><a href="contact.html">Контакты</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="main">
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Блог</span>
+          <h2 class="section-title">Мои <span class="gradient-text">статьи</span></h2>
+          <p class="section-subtitle">Делюсь опытом, мыслями и полезными знаниями о разработке</p>
+        </div>
+
+        <!-- Featured Article -->
+        <div class="featured-project mb-3">
+          <div>
+            <span class="featured-badge">&#128293; Новое</span>
+            <div style="color: var(--text-light); font-size: 0.85rem; margin-bottom: 0.5rem;">15 марта 2024 &bull; 12 мин чтения</div>
+            <h3 style="font-size: 1.8rem; color: var(--text-white); margin-bottom: 1rem;">Как я перешёл с JavaScript на Rust и что из этого вышло</h3>
+            <p style="color: var(--text-light); margin-bottom: 1.5rem;">
+              Рассказываю о своём опыте изучения Rust после многих лет работы с JavaScript.
+              Почему системное программирование стало моей новой страстью, какие проекты я переписал на Rust
+              и какой прирост производительности получил.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">Rust</span>
+              <span class="project-tag">JavaScript</span>
+              <span class="project-tag">Performance</span>
+              <span class="project-tag">Career</span>
+            </div>
+            <a href="#" class="btn btn-primary mt-2" style="padding: 0.65rem 1.5rem;">Читать статью &#8594;</a>
+          </div>
+          <div class="project-image" style="height: 300px; border-radius: 16px; overflow: hidden;">
+            <div class="project-image-gradient g2" style="height: 100%;">
+              <div class="project-image-pattern"></div>
+              &#128640;
+            </div>
+          </div>
+        </div>
+
+        <!-- Blog Grid -->
+        <div class="grid-3">
+          <!-- Article 1 -->
+          <article class="project-card">
+            <div class="project-image">
+              <div class="project-image-gradient g1">
+                <div class="project-image-pattern"></div>
+                &#9881;
+              </div>
+            </div>
+            <div class="project-body">
+              <div style="color: var(--text-light); font-size: 0.8rem; margin-bottom: 0.5rem;">8 марта 2024 &bull; 8 мин</div>
+              <h3>Микросервисы vs Монолит: что выбрать в 2024?</h3>
+              <p>Разбираю плюсы и минусы обоих подходов на реальных примерах из своей практики. Спойлер: всё зависит от контекста.</p>
+              <div class="project-tags">
+                <span class="project-tag">Architecture</span>
+                <span class="project-tag">Backend</span>
+              </div>
+              <a href="#" class="project-link project-link-primary">Читать &#8594;</a>
+            </div>
+          </article>
+
+          <!-- Article 2 -->
+          <article class="project-card">
+            <div class="project-image">
+              <div class="project-image-gradient g3">
+                <div class="project-image-pattern"></div>
+                &#128187;
+              </div>
+            </div>
+            <div class="project-body">
+              <div style="color: var(--text-light); font-size: 0.8rem; margin-bottom: 0.5rem;">1 марта 2024 &bull; 10 мин</div>
+              <h3>CSS-only анимации: 20 трюков без JavaScript</h3>
+              <p>Коллекция продвинутых CSS-анимаций и эффектов, которые не требуют ни строчки JS. Примеры кода и живые демо.</p>
+              <div class="project-tags">
+                <span class="project-tag">CSS</span>
+                <span class="project-tag">Animation</span>
+              </div>
+              <a href="#" class="project-link project-link-primary">Читать &#8594;</a>
+            </div>
+          </article>
+
+          <!-- Article 3 -->
+          <article class="project-card">
+            <div class="project-image">
+              <div class="project-image-gradient g4">
+                <div class="project-image-pattern"></div>
+                &#129302;
+              </div>
+            </div>
+            <div class="project-body">
+              <div style="color: var(--text-light); font-size: 0.8rem; margin-bottom: 0.5rem;">22 февраля 2024 &bull; 15 мин</div>
+              <h3>Интеграция GPT в ваше приложение: пошаговый гайд</h3>
+              <p>Подробная инструкция по интеграции OpenAI API в веб-приложение. От получения ключа до streaming-ответов.</p>
+              <div class="project-tags">
+                <span class="project-tag">AI</span>
+                <span class="project-tag">API</span>
+                <span class="project-tag">Tutorial</span>
+              </div>
+              <a href="#" class="project-link project-link-primary">Читать &#8594;</a>
+            </div>
+          </article>
+
+          <!-- Article 4 -->
+          <article class="project-card">
+            <div class="project-image">
+              <div class="project-image-gradient g5">
+                <div class="project-image-pattern"></div>
+                &#128024;
+              </div>
+            </div>
+            <div class="project-body">
+              <div style="color: var(--text-light); font-size: 0.8rem; margin-bottom: 0.5rem;">15 февраля 2024 &bull; 7 мин</div>
+              <h3>Docker для начинающих: от нуля до продакшена</h3>
+              <p>Простое и понятное введение в Docker. Контейнеры, образы, docker-compose -- всё, что нужно знать для старта.</p>
+              <div class="project-tags">
+                <span class="project-tag">Docker</span>
+                <span class="project-tag">DevOps</span>
+              </div>
+              <a href="#" class="project-link project-link-primary">Читать &#8594;</a>
+            </div>
+          </article>
+
+          <!-- Article 5 -->
+          <article class="project-card">
+            <div class="project-image">
+              <div class="project-image-gradient g6">
+                <div class="project-image-pattern"></div>
+                &#128274;
+              </div>
+            </div>
+            <div class="project-body">
+              <div style="color: var(--text-light); font-size: 0.8rem; margin-bottom: 0.5rem;">8 февраля 2024 &bull; 11 мин</div>
+              <h3>10 ошибок безопасности, которые допускают все разработчики</h3>
+              <p>Самые распространённые уязвимости в веб-приложениях и как их избежать. SQL-инъекции, XSS, CSRF и другие.</p>
+              <div class="project-tags">
+                <span class="project-tag">Security</span>
+                <span class="project-tag">Web</span>
+              </div>
+              <a href="#" class="project-link project-link-primary">Читать &#8594;</a>
+            </div>
+          </article>
+
+          <!-- Article 6 -->
+          <article class="project-card">
+            <div class="project-image">
+              <div class="project-image-gradient g1">
+                <div class="project-image-pattern"></div>
+                &#128200;
+              </div>
+            </div>
+            <div class="project-body">
+              <div style="color: var(--text-light); font-size: 0.8rem; margin-bottom: 0.5rem;">1 февраля 2024 &bull; 9 мин</div>
+              <h3>Оптимизация React-приложений: практический чеклист</h3>
+              <p>Как ускорить ваше React-приложение в 5 раз. Memo, useMemo, useCallback, виртуализация, code splitting и другие техники.</p>
+              <div class="project-tags">
+                <span class="project-tag">React</span>
+                <span class="project-tag">Performance</span>
+              </div>
+              <a href="#" class="project-link project-link-primary">Читать &#8594;</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="divider"></div>
+
+        <!-- Newsletter CTA -->
+        <div class="highlight-box text-center">
+          <h2 class="section-title">&#128233; Подписка на <span class="gradient-text">обновления</span></h2>
+          <p class="section-subtitle mb-3">Получайте новые статьи и полезные материалы прямо на почту</p>
+          <form action="#" method="POST" style="max-width: 500px; margin: 0 auto;">
+            <div class="form-row">
+              <div class="form-group" style="margin-bottom: 0;">
+                <input type="email" placeholder="your@email.com" style="height: 50px;">
+              </div>
+              <div class="form-group" style="margin-bottom: 0;">
+                <button type="submit" class="btn btn-primary" style="height: 50px; width: 100%; justify-content: center;">Подписаться</button>
+              </div>
+            </div>
+          </form>
+          <p style="color: var(--text-light); font-size: 0.8rem; margin-top: 0.75rem;">Никакого спама. Только полезный контент. Отписка в один клик.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">CA<span>.dev</span></a>
+        <p>Full-Stack разработчик с безграничным стеком технологий.</p>
+        <div class="social-links">
+          <a href="#" class="social-link">GH</a>
+          <a href="#" class="social-link">TG</a>
+          <a href="#" class="social-link">LI</a>
+          <a href="#" class="social-link">TW</a>
+        </div>
+      </div>
+      <div class="footer-column">
+        <h4>Навигация</h4>
+        <ul>
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="about.html">Обо мне</a></li>
+          <li><a href="skills.html">Навыки</a></li>
+          <li><a href="projects.html">Проекты</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h4>Услуги</h4>
+        <ul>
+          <li><a href="services.html">Веб-разработка</a></li>
+          <li><a href="services.html">Мобильная разработка</a></li>
+          <li><a href="services.html">Backend &amp; API</a></li>
+          <li><a href="services.html">DevOps</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h4>Контакты</h4>
+        <ul>
+          <li><a href="contact.html">Написать</a></li>
+          <li><a href="#">GitHub</a></li>
+          <li><a href="#">Telegram</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2024 Чупик Александр. Все права защищены.</span>
+      <span>Сделано с &#10084; на чистом HTML &amp; CSS</span>
+    </div>
+  </footer>
+</body>
+</html>

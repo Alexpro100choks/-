@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Проекты - Чупик Александр</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg-animation"></div>
+  <div class="floating-shapes">
+    <div class="shape shape-1"></div>
+    <div class="shape shape-2"></div>
+    <div class="shape shape-3"></div>
+    <div class="shape shape-4"></div>
+    <div class="shape shape-5"></div>
+  </div>
+  <div class="grid-overlay"></div>
+
+  <header class="header">
+    <nav class="nav-container">
+      <a href="index.html" class="logo">CA<span>.dev</span></a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="nav-toggle-label"><span></span></label>
+      <ul class="nav-links">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="about.html">Обо мне</a></li>
+        <li><a href="skills.html">Навыки</a></li>
+        <li><a href="projects.html" class="active">Проекты</a></li>
+        <li><a href="services.html">Услуги</a></li>
+        <li><a href="blog.html">Блог</a></li>
+        <li><a href="contact.html">Контакты</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="main">
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Портфолио</span>
+          <h2 class="section-title">Мои <span class="gradient-text">проекты</span></h2>
+          <p class="section-subtitle">Избранные работы, которыми я горжусь</p>
+        </div>
+
+        <!-- Featured Project -->
+        <div class="featured-project">
+          <div>
+            <span class="featured-badge">&#11088; Избранный проект</span>
+            <h3 style="font-size: 1.8rem; color: var(--text-white); margin-bottom: 1rem;">CloudSync Platform</h3>
+            <p style="color: var(--text-light); margin-bottom: 1.5rem;">
+              Масштабная облачная платформа для синхронизации данных между устройствами в реальном времени.
+              Обрабатывает более 10 миллионов запросов в день. Микросервисная архитектура на Go и Rust
+              с фронтендом на React и мобильным приложением на Flutter.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">Go</span>
+              <span class="project-tag">Rust</span>
+              <span class="project-tag">React</span>
+              <span class="project-tag">Flutter</span>
+              <span class="project-tag">Kubernetes</span>
+              <span class="project-tag">gRPC</span>
+              <span class="project-tag">PostgreSQL</span>
+              <span class="project-tag">Redis</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="btn btn-primary" style="padding: 0.65rem 1.5rem;">&#128279; Подробнее</a>
+              <a href="#" class="btn btn-outline" style="padding: 0.65rem 1.5rem;">&#128187; GitHub</a>
+            </div>
+          </div>
+          <div class="project-image" style="height: 300px; border-radius: 16px; overflow: hidden;">
+            <div class="project-image-gradient g1" style="height: 100%;">
+              <div class="project-image-pattern"></div>
+              &#9729;
+            </div>
+          </div>
+        </div>
+
+        <!-- Project Grid -->
+        <div class="grid-3">
+          <div class="project-card">
+            <div class="project-image">
+              <div class="project-image-gradient g2">
+                <div class="project-image-pattern"></div>
+                &#128722;
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>E-Commerce Engine</h3>
+              <p>Высоконагруженный интернет-магазин с системой рекомендаций на базе ML и real-time аналитикой.</p>
+              <div class="project-tags">
+                <span class="project-tag">Next.js</span>
+                <span class="project-tag">Node.js</span>
+                <span class="project-tag">Python</span>
+                <span class="project-tag">ML</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-link project-link-primary">&#128279; Demo</a>
+                <a href="#" class="project-link project-link-secondary">&#128187; Code</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image">
+              <div class="project-image-gradient g3">
+                <div class="project-image-pattern"></div>
+                &#128172;
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>RealTime Chat</h3>
+              <p>Мессенджер с шифрованием, голосовыми и видеозвонками, поддержкой групповых чатов и файлообменом.</p>
+              <div class="project-tags">
+                <span class="project-tag">React</span>
+                <span class="project-tag">WebSocket</span>
+                <span class="project-tag">Go</span>
+                <span class="project-tag">WebRTC</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-link project-link-primary">&#128279; Demo</a>
+                <a href="#" class="project-link project-link-secondary">&#128187; Code</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image">
+              <div class="project-image-gradient g4">
+                <div class="project-image-pattern"></div>
+                &#129302;
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>AI Content Generator</h3>
+              <p>Платформа для генерации контента с использованием GPT и Stable Diffusion. Создание текстов, изображений и видео.</p>
+              <div class="project-tags">
+                <span class="project-tag">Python</span>
+                <span class="project-tag">FastAPI</span>
+                <span class="project-tag">PyTorch</span>
+                <span class="project-tag">Vue.js</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-link project-link-primary">&#128279; Demo</a>
+                <a href="#" class="project-link project-link-secondary">&#128187; Code</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image">
+              <div class="project-image-gradient g5">
+                <div class="project-image-pattern"></div>
+                &#128200;
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>FinTech Dashboard</h3>
+              <p>Финансовая панель управления с графиками в реальном времени, аналитикой и интеграцией с банковскими API.</p>
+              <div class="project-tags">
+                <span class="project-tag">React</span>
+                <span class="project-tag">D3.js</span>
+                <span class="project-tag">Node.js</span>
+                <span class="project-tag">PostgreSQL</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-link project-link-primary">&#128279; Demo</a>
+                <a href="#" class="project-link project-link-secondary">&#128187; Code</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image">
+              <div class="project-image-gradient g6">
+                <div class="project-image-pattern"></div>
+                &#127918;
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>Game Engine</h3>
+              <p>Легковесный 2D игровой движок на C++ с физическим движком, системой частиц и редактором уровней.</p>
+              <div class="project-tags">
+                <span class="project-tag">C++</span>
+                <span class="project-tag">OpenGL</span>
+                <span class="project-tag">Lua</span>
+                <span class="project-tag">SDL2</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-link project-link-primary">&#128279; Demo</a>
+                <a href="#" class="project-link project-link-secondary">&#128187; Code</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image">
+              <div class="project-image-gradient g1">
+                <div class="project-image-pattern"></div>
+                &#128241;
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>Health Tracker App</h3>
+              <p>Мобильное приложение для отслеживания здоровья с интеграцией фитнес-трекеров и персональным AI-ассистентом.</p>
+              <div class="project-tags">
+                <span class="project-tag">Flutter</span>
+                <span class="project-tag">Dart</span>
+                <span class="project-tag">Firebase</span>
+                <span class="project-tag">ML Kit</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-link project-link-primary">&#128279; Demo</a>
+                <a href="#" class="project-link project-link-secondary">&#128187; Code</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <!-- More projects -->
+        <div class="section-header">
+          <h2 class="section-title">Open Source <span class="gradient-text">вклад</span></h2>
+          <p class="section-subtitle">Мои опенсорс-проекты и библиотеки</p>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-icon purple">&#128230;</div>
+            <h3>fast-validator</h3>
+            <p>Высокопроизводительная библиотека валидации данных для Node.js. Более 5000 звёзд на GitHub и 200K+ загрузок в неделю.</p>
+            <div class="project-tags mt-2">
+              <span class="project-tag">TypeScript</span>
+              <span class="project-tag">npm</span>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-icon teal">&#128295;</div>
+            <h3>go-microkit</h3>
+            <p>Фреймворк для быстрого создания микросервисов на Go. Встроенные логирование, трейсинг и health-checks.</p>
+            <div class="project-tags mt-2">
+              <span class="project-tag">Go</span>
+              <span class="project-tag">gRPC</span>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-icon pink">&#127912;</div>
+            <h3>css-magic</h3>
+            <p>Коллекция из 100+ CSS-анимаций и эффектов, готовых к использованию. Без JavaScript, только чистый CSS.</p>
+            <div class="project-tags mt-2">
+              <span class="project-tag">CSS</span>
+              <span class="project-tag">Animation</span>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-icon green">&#128024;</div>
+            <h3>rust-blazer</h3>
+            <p>Сверхбыстрый HTTP-сервер на Rust, обрабатывающий 500K+ запросов в секунду на одном ядре.</p>
+            <div class="project-tags mt-2">
+              <span class="project-tag">Rust</span>
+              <span class="project-tag">async</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">CA<span>.dev</span></a>
+        <p>Full-Stack разработчик с безграничным стеком технологий.</p>
+        <div class="social-links">
+          <a href="#" class="social-link">GH</a>
+          <a href="#" class="social-link">TG</a>
+          <a href="#" class="social-link">LI</a>
+          <a href="#" class="social-link">TW</a>
+        </div>
+      </div>
+      <div class="footer-column">
+        <h4>Навигация</h4>
+        <ul>
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="about.html">Обо мне</a></li>
+          <li><a href="skills.html">Навыки</a></li>
+          <li><a href="projects.html">Проекты</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h4>Услуги</h4>
+        <ul>
+          <li><a href="skills.html">Frontend</a></li>
+          <li><a href="skills.html">Backend</a></li>
+          <li><a href="skills.html">Mobile</a></li>
+          <li><a href="skills.html">DevOps</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h4>Контакты</h4>
+        <ul>
+          <li><a href="contact.html">Написать</a></li>
+          <li><a href="#">GitHub</a></li>
+          <li><a href="#">Telegram</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2024 Чупик Александр. Все права защищены.</span>
+      <span>Сделано с &#10084; на чистом HTML &amp; CSS</span>
+    </div>
+  </footer>
+</body>
+</html>

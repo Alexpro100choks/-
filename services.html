@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Услуги - Чупик Александр</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg-animation"></div>
+  <div class="floating-shapes">
+    <div class="shape shape-1"></div>
+    <div class="shape shape-2"></div>
+    <div class="shape shape-3"></div>
+    <div class="shape shape-4"></div>
+    <div class="shape shape-5"></div>
+  </div>
+  <div class="grid-overlay"></div>
+
+  <header class="header">
+    <nav class="nav-container">
+      <a href="index.html" class="logo">CA<span>.dev</span></a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="nav-toggle-label"><span></span></label>
+      <ul class="nav-links">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="about.html">Обо мне</a></li>
+        <li><a href="skills.html">Навыки</a></li>
+        <li><a href="projects.html">Проекты</a></li>
+        <li><a href="services.html" class="active">Услуги</a></li>
+        <li><a href="blog.html">Блог</a></li>
+        <li><a href="contact.html">Контакты</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="main">
+    <!-- Hero -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Услуги</span>
+          <h2 class="section-title">Что я могу <span class="gradient-text">сделать для вас</span></h2>
+          <p class="section-subtitle">Комплексные решения для бизнеса любого масштаба</p>
+        </div>
+
+        <!-- Pricing-like service cards -->
+        <div class="grid-3">
+          <div class="card" style="text-align: center;">
+            <div class="service-number">01</div>
+            <div class="card-icon purple" style="margin: 0 auto 1.2rem;">&#127760;</div>
+            <h3>Веб-разработка</h3>
+            <p style="margin-bottom: 1.5rem;">Создание современных веб-приложений любой сложности: от лендингов до SaaS-платформ.</p>
+            <ul style="list-style: none; text-align: left; color: var(--text-light); font-size: 0.95rem;">
+              <li style="padding: 0.4rem 0; border-bottom: 1px solid rgba(108,92,231,0.1);">&#10003; Корпоративные сайты</li>
+              <li style="padding: 0.4rem 0; border-bottom: 1px solid rgba(108,92,231,0.1);">&#10003; SPA / PWA приложения</li>
+              <li style="padding: 0.4rem 0; border-bottom: 1px solid rgba(108,92,231,0.1);">&#10003; E-commerce решения</li>
+              <li style="padding: 0.4rem 0; border-bottom: 1px solid rgba(108,92,231,0.1);">&#10003; Административные панели</li>
+              <li style="padding: 0.4rem 0; border-bottom: 1px solid rgba(108,92,231,0.1);">&#10003; Real-time приложения</li>
+              <li style="padding: 0.4rem 0;">&#10003; SEO-оптимизация</li>
+            </ul>
+            <a href="contact.html" class="btn btn-primary mt-2" style="width: 100%; justify-content: center;">Заказать</a>
+          </div>
+
+          <div class="card" style="text-align: center; border-color: rgba(108,92,231,0.4); position: relative;">
+            <div style="position: absolute; top: -12px; left: 50%; transform: translateX(-50%); background: var(--gradient-1); padding: 0.3rem 1.2rem; border-radius: 50px; font-size: 0.8rem; color: white; font-weight: 600;">ПОПУЛЯРНОЕ</div>
+            <div class="service-number">02</div>
+            <div class="card-icon teal" style="margin: 0 auto 1.2rem;">&#128241;</div>
+            <h3>Мобильная разработка</h3>
+            <p style="margin-bottom: 1.5rem;">Нативные и кроссплатформенные мобильные приложения для iOS и Android.</p>
+            <ul style="list-style: none; text-align: left; color: var(--text-light); font-size: 0.95rem;">
+              <li style="padding: 0.4rem 0; border-bottom: 1px solid rgba(108,92,231,0.1);">&#10003; iOS приложения (Swift)</li>
+              <li style="padding: 0.4rem 0; border-bottom: 1px solid rgba(108,92,231,0.1);">&#10003; Android приложения (Kotlin)</li>
+              <li style="padding: 0.4rem 0; border-bottom: 1px solid rgba(108,92,231,0.1);">&#10003; Кроссплатформа (Flutter/RN)</li>
+              <li style="padding: 0.4rem 0; border-bottom: 1px solid rgba(108,92,231,0.1);">&#10003; Push-уведомления</li>
+              <li style="padding: 0.4rem 0; border-bottom: 1px solid rgba(108,92,231,0.1);">&#10003; Оффлайн-режим</li>
+              <li style="padding: 0.4rem 0;">&#10003; Публикация в сторах</li>
+            </ul>
+            <a href="contact.html" class="btn btn-primary mt-2" style="width: 100%; justify-content: center;">Заказать</a>
+          </div>
+
+          <div class="card" style="text-align: center;">
+            <div class="service-number">03</div>
+            <div class="card-icon pink" style="margin: 0 auto 1.2rem;">&#9881;</div>
+            <h3>Backend &amp; API</h3>
+            <p style="margin-bottom: 1.5rem;">Надёжные серверные решения и API для ваших приложений.</p>
+            <ul style="list-style: none; text-align: left; color: var(--text-light); font-size: 0.95rem;">
+              <li style="padding: 0.4rem 0; border-bottom: 1px solid rgba(108,92,231,0.1);">&#10003; REST / GraphQL API</li>
+              <li style="padding: 0.4rem 0; border-bottom: 1px solid rgba(108,92,231,0.1);">&#10003; Микросервисы</li>
+              <li style="padding: 0.4rem 0; border-bottom: 1px solid rgba(108,92,231,0.1);">&#10003; Базы данных</li>
+              <li style="padding: 0.4rem 0; border-bottom: 1px solid rgba(108,92,231,0.1);">&#10003; Авторизация / OAuth</li>
+              <li style="padding: 0.4rem 0; border-bottom: 1px solid rgba(108,92,231,0.1);">&#10003; Интеграция платежей</li>
+              <li style="padding: 0.4rem 0;">&#10003; WebSocket / Real-time</li>
+            </ul>
+            <a href="contact.html" class="btn btn-primary mt-2" style="width: 100%; justify-content: center;">Заказать</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container"><div class="divider"></div></div>
+
+    <!-- Additional services -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Дополнительно</span>
+          <h2 class="section-title">Ещё <span class="gradient-text">услуги</span></h2>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-icon blue">&#9729;</div>
+            <h3>DevOps &amp; Инфраструктура</h3>
+            <p>Настройка CI/CD пайплайнов, контейнеризация приложений, развёртывание в облаке. Docker, Kubernetes, Terraform, AWS/GCP/Azure.</p>
+            <div class="skill-tags mt-2">
+              <span class="skill-tag">Docker</span>
+              <span class="skill-tag">K8s</span>
+              <span class="skill-tag">CI/CD</span>
+              <span class="skill-tag">AWS</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-icon orange">&#129302;</div>
+            <h3>AI &amp; Machine Learning</h3>
+            <p>Разработка AI-решений: чат-боты, системы рекомендаций, компьютерное зрение, обработка естественного языка, генеративный AI.</p>
+            <div class="skill-tags mt-2">
+              <span class="skill-tag">GPT</span>
+              <span class="skill-tag">TensorFlow</span>
+              <span class="skill-tag">CV</span>
+              <span class="skill-tag">NLP</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-icon green">&#128274;</div>
+            <h3>Аудит безопасности</h3>
+            <p>Проверка вашего приложения на уязвимости, пентестинг, настройка защиты. OWASP Top 10, аудит кода, мониторинг угроз.</p>
+            <div class="skill-tags mt-2">
+              <span class="skill-tag">Pentest</span>
+              <span class="skill-tag">OWASP</span>
+              <span class="skill-tag">SSL</span>
+              <span class="skill-tag">WAF</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-icon purple">&#128202;</div>
+            <h3>Консалтинг &amp; Менторство</h3>
+            <p>Технический консалтинг, ревью архитектуры, менторство для команд разработки. Code review, best practices, обучение.</p>
+            <div class="skill-tags mt-2">
+              <span class="skill-tag">Architecture</span>
+              <span class="skill-tag">Code Review</span>
+              <span class="skill-tag">Mentoring</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Процесс</span>
+          <h2 class="section-title">Как я <span class="gradient-text">работаю</span></h2>
+          <p class="section-subtitle">Прозрачный и эффективный процесс от идеи до запуска</p>
+        </div>
+
+        <div class="grid-4">
+          <div class="card text-center">
+            <div class="service-number">01</div>
+            <h3>&#128172; Обсуждение</h3>
+            <p>Обсуждаем вашу идею, требования и цели. Бесплатная консультация.</p>
+          </div>
+          <div class="card text-center">
+            <div class="service-number">02</div>
+            <h3>&#128196; Планирование</h3>
+            <p>Составляю техническое задание, выбираю стек, оцениваю сроки и бюджет.</p>
+          </div>
+          <div class="card text-center">
+            <div class="service-number">03</div>
+            <h3>&#128187; Разработка</h3>
+            <p>Пишу код, регулярно показываю прогресс. Итеративный подход с обратной связью.</p>
+          </div>
+          <div class="card text-center">
+            <div class="service-number">04</div>
+            <h3>&#128640; Запуск</h3>
+            <p>Деплой, тестирование, запуск в продакшен. Гарантийная поддержка.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tech stack showcase -->
+    <section class="section">
+      <div class="container">
+        <div class="highlight-box text-center">
+          <h2 class="section-title">&#128161; Почему <span class="gradient-text">именно я</span>?</h2>
+          <div class="grid-3 mt-3">
+            <div style="text-align: center;">
+              <span class="stat-number">8+</span>
+              <span class="stat-label" style="display: block;">Лет коммерческого опыта</span>
+            </div>
+            <div style="text-align: center;">
+              <span class="stat-number">150+</span>
+              <span class="stat-label" style="display: block;">Завершённых проектов</span>
+            </div>
+            <div style="text-align: center;">
+              <span class="stat-number">100%</span>
+              <span class="stat-label" style="display: block;">Довольных клиентов</span>
+            </div>
+          </div>
+          <div class="grid-2 mt-3" style="text-align: left;">
+            <div>
+              <p style="color: var(--text-light); margin-bottom: 0.5rem;">&#10003; Полный цикл разработки -- от идеи до деплоя</p>
+              <p style="color: var(--text-light); margin-bottom: 0.5rem;">&#10003; Владею 50+ технологиями и инструментами</p>
+              <p style="color: var(--text-light); margin-bottom: 0.5rem;">&#10003; Чистый, документированный код</p>
+            </div>
+            <div>
+              <p style="color: var(--text-light); margin-bottom: 0.5rem;">&#10003; Соблюдение дедлайнов</p>
+              <p style="color: var(--text-light); margin-bottom: 0.5rem;">&#10003; Прозрачная коммуникация</p>
+              <p style="color: var(--text-light); margin-bottom: 0.5rem;">&#10003; Гарантийная поддержка после запуска</p>
+            </div>
+          </div>
+          <a href="contact.html" class="btn btn-primary mt-3">&#128640; Начать проект</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">CA<span>.dev</span></a>
+        <p>Full-Stack разработчик с безграничным стеком технологий.</p>
+        <div class="social-links">
+          <a href="#" class="social-link">GH</a>
+          <a href="#" class="social-link">TG</a>
+          <a href="#" class="social-link">LI</a>
+          <a href="#" class="social-link">TW</a>
+        </div>
+      </div>
+      <div class="footer-column">
+        <h4>Навигация</h4>
+        <ul>
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="about.html">Обо мне</a></li>
+          <li><a href="skills.html">Навыки</a></li>
+          <li><a href="projects.html">Проекты</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h4>Услуги</h4>
+        <ul>
+          <li><a href="services.html">Веб-разработка</a></li>
+          <li><a href="services.html">Мобильная разработка</a></li>
+          <li><a href="services.html">Backend &amp; API</a></li>
+          <li><a href="services.html">DevOps</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h4>Контакты</h4>
+        <ul>
+          <li><a href="contact.html">Написать</a></li>
+          <li><a href="#">GitHub</a></li>
+          <li><a href="#">Telegram</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2024 Чупик Александр. Все права защищены.</span>
+      <span>Сделано с &#10084; на чистом HTML &amp; CSS</span>
+    </div>
+  </footer>
+</body>
+</html>
